@@ -44,7 +44,9 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 ## Data and images
 - **Stars:** ESA Gaia DR3 (ESA/Gaia/DPAC), CC BY-SA 3.0 IGO; constellation figures from Hipparcos planetarium data; IAU constellation boundaries via CDS VizieR VI/49.
+- **Star checks and names:** HYG database v4.1 (D. Nash, astronexus/HYG-Database), CC BY-SA 4.0, used to check and correct star places, magnitudes and distances; star names from the IAU Working Group on Star Names' IAU-Catalog of Star Names (exopla.net/star-names).
 - **Spacecraft:** JPL Horizons (NASA/JPL), Voyager 1 and 2 positions.
+- **Planet brightness:** equations of Mallama & Hilton (2018), *Astronomy and Computing* 25, 10–24.
 - **Constellation drawings:** Johannes Hevelius, *Firmamentum Sobiescianum sive Uranographia* (Gdańsk, 1690), public domain; scans from Polona (Biblioteka Narodowa, Warsaw) and Wikimedia Commons.
 - **Surface maps:** Solar System Scope (solarsystemscope.com), CC BY 4.0, resized and re-encoded; NASA Blue Marble and Visible Earth (public domain); Earth relief SRTM30_PLUS (Becker et al. 2009) and Mars relief MOLA (Mars Global Surveyor), via SHTOOLS; coastlines Natural Earth (public domain).
 - **Moving continents:** PALEOMAP (C. R. Scotese, PALEOMAP Project), CC BY 3.0, as distributed with GPlates.
