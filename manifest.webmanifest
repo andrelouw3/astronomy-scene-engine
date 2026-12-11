@@ -1,0 +1,32 @@
+{
+ "name": "Astronomical Scene Engine",
+ "short_name": "Scene Engine",
+ "description": "Fly the Solar System, stand on other worlds, watch eclipses, transits and meteor showers, and see the sky as it was. Free, offline, honest about its data.",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#050607",
+ "theme_color": "#050607",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
